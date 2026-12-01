@@ -2,6 +2,8 @@
 
 Pull a local competitor's SEO apart with Claude Code, then build their best pages onto your site.
 
+Want the walkthrough, more free blueprints and the prompts from my other videos? Join the [free Automatable community](https://jonocatliff.com/skool-free/github/steal-competitor-seo).
+
 ```
 git clone https://github.com/youtube-jono/steal-competitor-seo.git
 cd steal-competitor-seo
@@ -39,4 +41,6 @@ Setup for all three: `references/setup.md`.
 - Deploy your site. New pages stay local until you fill the amber boxes and say go.
 - Get around a captcha. If Google asks, you solve it.
 
-Everything I teach publicly is free. The rest of the SEO blueprint lives in the community: https://www.skool.com/automatable-free
+Everything I teach publicly is free. The rest of the SEO blueprint lives in the community: https://jonocatliff.com/skool-free/github/steal-competitor-seo
+
+The paid community helps you optimize it: Google Business Profile setup, the review machine, internal linking, and 5 live calls a week with me. Get started on a free 7-day trial: https://jonocatliff.com/skool/github/steal-competitor-seo
